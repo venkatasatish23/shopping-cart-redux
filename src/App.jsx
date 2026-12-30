@@ -8,7 +8,7 @@ function App() {
   return (
     <div className="app-container">
       <header className="app-header">
-        <h1>NEON<span>CART</span></h1>
+        <h1>NEON<span> SHOPPING CART</span></h1>
         <p>Your next-generation shopping experience</p>
       </header>
       <main>
