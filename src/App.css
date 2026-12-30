@@ -1,0 +1,90 @@
+.app-container{
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 24px;
+}
+
+.app-header{
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.app-header h1{
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #F1F5F9;
+}
+
+.app-header h1 span{
+  color: #22D3EE;
+  text-shadow: 0 0 15px #22D3EE;
+}
+
+.app-header p {
+  color: #94A388;
+  margin-top: 12px;
+}
+
+.btn{
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin: 3px;
+}
+
+.btn-primary{
+  background: #22D3EE;
+  color: #071719;
+  box-shadow: 0 0 10px #22D3EE55;
+}
+
+.btn-primary:hover{
+  background: #67E8F9;
+  box-shadow: 0 0 20px #22D3EE;
+  transform: translateY(-2px);
+}
+
+.btn-quantity{
+  background:  #102828;
+  color: #22D3EE;
+  border: 1px solid #22D3EE;
+  min-width: 38px;
+}
+
+.btn-quantity:hover{
+  background: #2DD3EE;
+  color: #071719;
+  box-shadow: 0 0 12px #22D3EE;
+}
+
+.btn-danger{
+  background: #3B1720;
+  color: #F87171;
+  border: 1px solid #F87171;
+}
+
+.btn-danger:hover{
+  background: #EF4444;
+  color: white;
+  box-shadow: 0 0 12px #EF4444;
+}
+
+.btn-clear{
+  background: transparent;
+  color: #22D3EE;
+  border:1px solid #22D3EE;
+}
+
+.btn-clear:hover{
+  background: #22D3EE;
+  color: #071719;
+  box-shadow: 0 0 15px #22D3EE;
+}
+
+.btn:active{
+  transform: scale(0.96);
+}
